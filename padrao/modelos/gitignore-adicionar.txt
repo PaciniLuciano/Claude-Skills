@@ -1,0 +1,6 @@
+# Acrescentar ao .gitignore do projeto (se ainda não existir)
+.venv/
+venv/
+env/
+__pycache__/
+.claude/settings.local.json
